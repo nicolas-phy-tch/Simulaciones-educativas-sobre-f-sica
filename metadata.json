@@ -1,0 +1,6 @@
+{
+  "name": "Simulación de Cinemática Lineal (MRU y MRUV)",
+  "description": "Simulación interactiva para el aprendizaje de movimiento rectilíneo uniforme (MRU) y variado (MRUV) en física.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
